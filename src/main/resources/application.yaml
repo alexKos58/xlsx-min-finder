@@ -1,5 +1,5 @@
 spring:
   application:
-    name: xlsx-min finder
+    name: xlsx-min-finder
 server:
   port: 8080
